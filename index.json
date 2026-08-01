@@ -1,0 +1,20 @@
+{
+  "name": "DragonXD07 VPM Repo",
+  "author": "dragonxd07",
+  "url": "https://ImDragonxd07/vpm-repo/index.json",
+  "id": "com.dragonxd07.vpmrepo",
+  "packages": {
+    "com.dragonxd07.vrccomponentcopier": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.dragonxd07.vrccomponentcopier",
+          "version": "1.0.0",
+          "displayName": "VRC Component Copier",
+          "description": "Copy missing GameObjects/Components between avatars.",
+          "unity": "2022.3",
+          "url": "https://github.com/ImDragonxd07/VrcComponentCopier/releases/download/1.0.0/com.dragonxd07.vrccomponentcopier.zip"
+        }
+      }
+    }
+  }
+}
