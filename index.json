@@ -12,7 +12,7 @@
           "displayName": "VRC Component Copier",
           "description": "Copy missing GameObjects/Components between avatars.",
           "unity": "6.0",
-          "url": "https://github.com/ImDragonxd07/VrcComponentCopier/releases/download/1.0.1/VrcComponentCopier.unitypackage"
+          "url": "https://github.com/ImDragonxd07/VrcComponentCopier/releases/download/1.0.1/com.dragonxd07.vrccomponentcopier.zip"
         },
         "1.0.0": {
           "name": "com.dragonxd07.vrccomponentcopier",
